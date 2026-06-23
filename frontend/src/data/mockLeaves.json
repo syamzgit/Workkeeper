@@ -1,0 +1,30 @@
+[
+  {
+    "id": "lv_1",
+    "employeeId": "EMP002",
+    "employeeName": "Harsh Patel",
+    "type": "privilege",
+    "startDate": "2026-05-20",
+    "endDate": "2026-05-22",
+    "days": 3,
+    "reason": "Family function",
+    "status": "pending",
+    "createdDate": "2026-05-10",
+    "copiedTo": []
+  },
+  {
+    "id": "lv_2",
+    "employeeId": "EMP001",
+    "employeeName": "Amit Shah",
+    "type": "optional",
+    "startDate": "2026-04-14",
+    "endDate": "2026-04-14",
+    "days": 1,
+    "reason": "Personal work",
+    "status": "approved",
+    "approvedBy": "System Admin",
+    "approvedDate": "2026-04-10",
+    "createdDate": "2026-04-08",
+    "copiedTo": []
+  }
+]

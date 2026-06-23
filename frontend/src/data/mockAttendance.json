@@ -1,0 +1,47 @@
+[
+  {
+    "id": "att_1",
+    "employeeId": "EMP001",
+    "employeeName": "Amit Shah",
+    "date": "2026-05-15",
+    "inTime": "09:05",
+    "outTime": "18:10",
+    "status": "present",
+    "workingHours": 8.1,
+    "workingFromHome": false,
+    "shift": "General",
+    "location": "Ahmedabad",
+    "source": "manual",
+    "notes": ""
+  },
+  {
+    "id": "att_2",
+    "employeeId": "EMP001",
+    "employeeName": "Amit Shah",
+    "date": "2026-05-14",
+    "inTime": "09:30",
+    "outTime": "18:00",
+    "status": "wfh",
+    "workingHours": 7.5,
+    "workingFromHome": true,
+    "shift": "General",
+    "location": null,
+    "source": "manual",
+    "notes": "Working from home"
+  },
+  {
+    "id": "att_3",
+    "employeeId": "EMP002",
+    "employeeName": "Harsh Patel",
+    "date": "2026-05-15",
+    "inTime": "09:00",
+    "outTime": "17:45",
+    "status": "present",
+    "workingHours": 7.75,
+    "workingFromHome": false,
+    "shift": "General",
+    "location": "Ahmedabad",
+    "source": "biometric",
+    "notes": ""
+  }
+]

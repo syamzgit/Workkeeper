@@ -1,0 +1,403 @@
+2026-06-23 15:52:21.415 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:21.415 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:21.415 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:21.415 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.415 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.630 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.630 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.630 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.630 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.630 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.660 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.660 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.660 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.660 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.660 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.667 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.667 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.667 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.667 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.667 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.672 +05:30 [INF] HTTP GET /api/shifts responded 401 in 47.8445 ms
+2026-06-23 15:52:21.671 +05:30 [INF] HTTP GET /api/holidays responded 401 in 46.2321 ms
+2026-06-23 15:52:21.671 +05:30 [INF] HTTP GET /api/employees responded 401 in 43.6296 ms
+2026-06-23 15:52:21.671 +05:30 [INF] HTTP GET /api/attendance/entries responded 401 in 45.7663 ms
+2026-06-23 15:52:21.673 +05:30 [INF] HTTP GET /api/leave/requests responded 401 in 49.2057 ms
+2026-06-23 15:52:21.680 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - 401 0 null 274.0302ms
+2026-06-23 15:52:21.681 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 401 0 null 275.7509ms
+2026-06-23 15:52:21.681 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/shifts - 401 0 null 274.0313ms
+2026-06-23 15:52:21.683 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/attendance/entries - 401 0 null 277.5759ms
+2026-06-23 15:52:21.686 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 401 0 null 281.1531ms
+2026-06-23 15:52:21.689 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:21.694 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:21.696 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.697 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/refresh - null null
+2026-06-23 15:52:21.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:21.703 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.705 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.709 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.712 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.716 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.717 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.721 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.722 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.722 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.723 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.725 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.726 +05:30 [INF] HTTP OPTIONS /api/auth/refresh responded 204 in 10.1404 ms
+2026-06-23 15:52:21.726 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.727 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.728 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.729 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.730 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.733 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/refresh - 204 null null 35.8255ms
+2026-06-23 15:52:21.734 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.735 +05:30 [INF] HTTP GET /api/shifts responded 401 in 29.7692 ms
+2026-06-23 15:52:21.736 +05:30 [INF] HTTP GET /api/holidays responded 401 in 27.6385 ms
+2026-06-23 15:52:21.738 +05:30 [INF] HTTP GET /api/employees responded 401 in 25.7759 ms
+2026-06-23 15:52:21.739 +05:30 [INF] HTTP GET /api/attendance/entries responded 401 in 21.1132 ms
+2026-06-23 15:52:21.743 +05:30 [INF] HTTP GET /api/leave/requests responded 401 in 22.7382 ms
+2026-06-23 15:52:21.744 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/refresh - application/json 107
+2026-06-23 15:52:21.745 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/shifts - 401 0 null 55.5934ms
+2026-06-23 15:52:21.747 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - 401 0 null 54.0696ms
+2026-06-23 15:52:21.749 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 401 0 null 53.2506ms
+2026-06-23 15:52:21.752 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/attendance/entries - 401 0 null 51.879ms
+2026-06-23 15:52:21.754 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 401 0 null 50.832ms
+2026-06-23 15:52:21.757 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.767 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.774 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.778 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.780 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.AuthController.RefreshToken (WorkKeeper.Api)'
+2026-06-23 15:52:21.781 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.781 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.783 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.785 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.785 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.786 +05:30 [INF] HTTP GET /api/employees responded 401 in 8.4744 ms
+2026-06-23 15:52:21.787 +05:30 [INF] HTTP GET /api/leave/requests responded 401 in 6.8363 ms
+2026-06-23 15:52:21.788 +05:30 [INF] Route matched with {action = "RefreshToken", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] RefreshToken(WorkKeeper.Api.Controllers.RefreshTokenRequest) on controller WorkKeeper.Api.Controllers.AuthController (WorkKeeper.Api).
+2026-06-23 15:52:21.789 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 401 0 null 22.0565ms
+2026-06-23 15:52:21.792 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 401 0 null 18.0712ms
+2026-06-23 15:52:21.798 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:21.804 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.807 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:21.808 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.809 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-23 15:52:21.809 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.810 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-23 15:52:21.811 +05:30 [INF] HTTP GET /api/employees responded 401 in 7.6715 ms
+2026-06-23 15:52:21.812 +05:30 [INF] HTTP GET /api/leave/requests responded 401 in 5.8193 ms
+2026-06-23 15:52:21.814 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 401 0 null 16.3207ms
+2026-06-23 15:52:21.817 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 401 0 null 15.3095ms
+2026-06-23 15:52:22.152 +05:30 [INF] Executed DbCommand (65ms) [Parameters=[@__token_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT r.id, r.created_at, r.employee_id, r.expires_at, r.replaced_by_id, r.revoked_at, r.token, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience
+FROM refresh_tokens AS r
+INNER JOIN employees AS e ON r.employee_id = e.id
+WHERE r.token = @__token_0
+LIMIT 1
+2026-06-23 15:52:22.259 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (DbType = DateTime), @p2='?' (DbType = Guid), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?' (DbType = DateTime), @p6='?' (DbType = Guid), @p7='?' (DbType = DateTime), @p8='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE refresh_tokens SET revoked_at = @p0
+WHERE id = @p1;
+INSERT INTO refresh_tokens (id, created_at, employee_id, expires_at, replaced_by_id, revoked_at, token)
+VALUES (@p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-06-23 15:52:22.270 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__token_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT r.id, r.created_at, r.employee_id, r.expires_at, r.replaced_by_id, r.revoked_at, r.token, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience
+FROM refresh_tokens AS r
+INNER JOIN employees AS e ON r.employee_id = e.id
+WHERE r.token = @__token_0
+LIMIT 1
+2026-06-23 15:52:22.279 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+UPDATE refresh_tokens SET replaced_by_id = @p0
+WHERE id = @p1;
+2026-06-23 15:52:22.286 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.TokenResponse'.
+2026-06-23 15:52:22.291 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.AuthController.RefreshToken (WorkKeeper.Api) in 496.3229ms
+2026-06-23 15:52:22.293 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.AuthController.RefreshToken (WorkKeeper.Api)'
+2026-06-23 15:52:22.294 +05:30 [INF] HTTP POST /api/auth/refresh responded 200 in 536.6447 ms
+2026-06-23 15:52:22.296 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/refresh - 200 null application/json; charset=utf-8 551.7023ms
+2026-06-23 15:52:22.300 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:22.300 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.300 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:22.301 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:22.301 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:22.302 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.302 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.305 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.307 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.309 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.312 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.314 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.315 +05:30 [INF] HTTP OPTIONS /api/shifts responded 204 in 12.8922 ms
+2026-06-23 15:52:22.317 +05:30 [INF] HTTP OPTIONS /api/employees responded 204 in 11.6661 ms
+2026-06-23 15:52:22.317 +05:30 [INF] HTTP OPTIONS /api/holidays responded 204 in 9.9745 ms
+2026-06-23 15:52:22.318 +05:30 [INF] HTTP OPTIONS /api/attendance/entries responded 204 in 8.5019 ms
+2026-06-23 15:52:22.319 +05:30 [INF] HTTP OPTIONS /api/shifts responded 204 in 7.1274 ms
+2026-06-23 15:52:22.320 +05:30 [INF] HTTP OPTIONS /api/leave/requests responded 204 in 5.3035 ms
+2026-06-23 15:52:22.322 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/shifts - 204 null null 22.2555ms
+2026-06-23 15:52:22.324 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - 204 null null 23.6558ms
+2026-06-23 15:52:22.326 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/holidays?year=2026 - 204 null null 25.6082ms
+2026-06-23 15:52:22.329 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/attendance/entries - 204 null null 28.3414ms
+2026-06-23 15:52:22.330 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/shifts - 204 null null 28.532ms
+2026-06-23 15:52:22.332 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 204 null null 30.229ms
+2026-06-23 15:52:22.335 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:22.338 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.342 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:22.345 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.349 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.352 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.355 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.357 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.360 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.363 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.367 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.370 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.371 +05:30 [INF] HTTP OPTIONS /api/holidays responded 204 in 16.0101 ms
+2026-06-23 15:52:22.372 +05:30 [INF] HTTP OPTIONS /api/employees responded 204 in 14.2555 ms
+2026-06-23 15:52:22.373 +05:30 [INF] HTTP OPTIONS /api/attendance/entries responded 204 in 12.7158 ms
+2026-06-23 15:52:22.374 +05:30 [INF] HTTP OPTIONS /api/leave/requests responded 204 in 10.7107 ms
+2026-06-23 15:52:22.375 +05:30 [INF] HTTP OPTIONS /api/employees responded 204 in 7.9828 ms
+2026-06-23 15:52:22.376 +05:30 [INF] HTTP OPTIONS /api/leave/requests responded 204 in 5.6187 ms
+2026-06-23 15:52:22.378 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/holidays?year=2026 - 204 null null 43.0713ms
+2026-06-23 15:52:22.380 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - 204 null null 41.8779ms
+2026-06-23 15:52:22.383 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/attendance/entries - 204 null null 40.8132ms
+2026-06-23 15:52:22.385 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 204 null null 39.7144ms
+2026-06-23 15:52:22.387 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - 204 null null 38.1529ms
+2026-06-23 15:52:22.389 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 204 null null 37.1207ms
+2026-06-23 15:52:22.393 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.397 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.401 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:22.405 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.409 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:22.413 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:22.416 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.419 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.422 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.426 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.429 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.432 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.433 +05:30 [INF] HTTP OPTIONS /api/employees responded 204 in 16.7712 ms
+2026-06-23 15:52:22.434 +05:30 [INF] HTTP OPTIONS /api/leave/requests responded 204 in 14.7756 ms
+2026-06-23 15:52:22.441 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/employees?page=1&pageSize=500 - 204 null null 47.4283ms
+2026-06-23 15:52:22.441 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.441 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api)'
+2026-06-23 15:52:22.441 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.442 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.453 +05:30 [INF] Route matched with {action = "GetAllEntries", controller = "Attendance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllEntries(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.Nullable`1[System.Guid]) on controller WorkKeeper.Api.Controllers.AttendanceController (WorkKeeper.Api).
+2026-06-23 15:52:22.443 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 204 null null 45.8323ms
+2026-06-23 15:52:22.448 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.454 +05:30 [INF] Route matched with {action = "GetAll", controller = "Employees"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Int32, Int32, System.String, System.String, System.String, System.String) on controller WorkKeeper.Api.Controllers.EmployeesController (WorkKeeper.Api).
+2026-06-23 15:52:22.453 +05:30 [INF] Route matched with {action = "GetAll", controller = "Holidays"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Nullable`1[System.Int32], System.String) on controller WorkKeeper.Api.Controllers.HolidaysController (WorkKeeper.Api).
+2026-06-23 15:52:22.454 +05:30 [INF] Route matched with {action = "GetAll", controller = "Shifts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WorkKeeper.Api.Controllers.ShiftsController (WorkKeeper.Api).
+2026-06-23 15:52:22.463 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.472 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.477 +05:30 [INF] Route matched with {action = "GetRequests", controller = "Leave"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRequests(System.Nullable`1[System.Guid], System.String, System.String, System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], Int32, Int32) on controller WorkKeeper.Api.Controllers.LeaveController (WorkKeeper.Api).
+2026-06-23 15:52:22.485 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@__employeeId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT a.id, a.created_at, a.created_by_id, a.date, a.employee_id, a.gate, a.location, a.remarks, a.shift_id, a.source, a.time, a.type, a.working_from_home, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience
+FROM attendance_entries AS a
+INNER JOIN employees AS e ON a.employee_id = e.id
+WHERE a.employee_id = @__employeeId_Value_0
+ORDER BY a.date, a.time
+2026-06-23 15:52:22.489 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.AttendanceEntryDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.491 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api) in 35.3677ms
+2026-06-23 15:52:22.494 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/attendance/entries - null null
+2026-06-23 15:52:22.507 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.498 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api)'
+2026-06-23 15:52:22.515 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api)'
+2026-06-23 15:52:22.524 +05:30 [INF] HTTP GET /api/attendance/entries responded 200 in 92.3241 ms
+2026-06-23 15:52:22.528 +05:30 [INF] Route matched with {action = "GetAllEntries", controller = "Attendance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllEntries(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.Nullable`1[System.Guid]) on controller WorkKeeper.Api.Controllers.AttendanceController (WorkKeeper.Api).
+2026-06-23 15:52:22.534 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/attendance/entries - 200 null application/json; charset=utf-8 119.9989ms
+2026-06-23 15:52:22.545 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__employeeId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT a.id, a.created_at, a.created_by_id, a.date, a.employee_id, a.gate, a.location, a.remarks, a.shift_id, a.source, a.time, a.type, a.working_from_home, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience
+FROM attendance_entries AS a
+INNER JOIN employees AS e ON a.employee_id = e.id
+WHERE a.employee_id = @__employeeId_Value_0
+ORDER BY a.date, a.time
+2026-06-23 15:52:22.553 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.AttendanceEntryDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.556 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api) in 15.5319ms
+2026-06-23 15:52:22.559 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.AttendanceController.GetAllEntries (WorkKeeper.Api)'
+2026-06-23 15:52:22.562 +05:30 [INF] HTTP GET /api/attendance/entries responded 200 in 54.7457 ms
+2026-06-23 15:52:22.565 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/attendance/entries - 200 null application/json; charset=utf-8 70.6763ms
+2026-06-23 15:52:22.587 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, s0.id, s0.group_name, s0.shift_id, s1.id, s1.shift_id, s1.status
+FROM shifts AS s
+LEFT JOIN shift_applicable_groups AS s0 ON s.id = s0.shift_id
+LEFT JOIN shift_applicable_statuses AS s1 ON s.id = s1.shift_id
+ORDER BY s.id, s0.id
+2026-06-23 15:52:22.587 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience
+FROM employees AS e
+LEFT JOIN shifts AS s ON e.shift_id = s.id
+LEFT JOIN employees AS e0 ON e.reporting_manager_id = e0.id
+2026-06-23 15:52:22.598 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.ShiftDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.603 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api) in 131.5538ms
+2026-06-23 15:52:22.605 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/shifts - null null
+2026-06-23 15:52:22.606 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.610 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.612 +05:30 [INF] HTTP GET /api/shifts responded 200 in 189.4085 ms
+2026-06-23 15:52:22.613 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__year_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT h.id, h.created_at, h.date, h.name, h.type, h.updated_at, h0.id, h0.group_name, h0.holiday_id, h1.id, h1.holiday_id, h1.office
+FROM holidays AS h
+LEFT JOIN holiday_applicable_groups AS h0 ON h.id = h0.holiday_id
+LEFT JOIN holiday_applicable_offices AS h1 ON h.id = h1.holiday_id
+WHERE date_part('year', h.date)::int = @__year_0
+ORDER BY h.date, h.id, h0.id
+2026-06-23 15:52:22.614 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.615 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__userId_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT l.id, l.approved_at, l.approved_by_id, l.comments, l.created_at, l.days, l.employee_id, l.end_date, l.reason, l.rejection_reason, l.start_date, l.status, l.type, l.updated_at, l.withdrawal_reason, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience, l0.id, l0.copied_to_name, l0.leave_request_id
+FROM leave_requests AS l
+INNER JOIN employees AS e ON l.employee_id = e.id
+LEFT JOIN employees AS e0 ON l.approved_by_id = e0.id
+LEFT JOIN leave_request_copied_to AS l0 ON l.id = l0.leave_request_id
+WHERE l.employee_id = @__userId_0 OR e.reporting_manager_id = @__userId_1 OR e.line_manager_id = @__userId_1
+ORDER BY l.created_at DESC, l.id, e.id, e0.id
+2026-06-23 15:52:22.616 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/shifts - 200 null application/json; charset=utf-8 215.0839ms
+2026-06-23 15:52:22.617 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.UserDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.622 +05:30 [INF] Route matched with {action = "GetAll", controller = "Shifts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WorkKeeper.Api.Controllers.ShiftsController (WorkKeeper.Api).
+2026-06-23 15:52:22.626 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.HolidayDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.637 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.638 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.LeaveRequestDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.638 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api) in 173.0096ms
+2026-06-23 15:52:22.639 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api) in 170.7008ms
+2026-06-23 15:52:22.642 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - null null
+2026-06-23 15:52:22.643 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.645 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, s0.id, s0.group_name, s0.shift_id, s1.id, s1.shift_id, s1.status
+FROM shifts AS s
+LEFT JOIN shift_applicable_groups AS s0 ON s.id = s0.shift_id
+LEFT JOIN shift_applicable_statuses AS s1 ON s.id = s1.shift_id
+ORDER BY s.id, s0.id
+2026-06-23 15:52:22.646 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api) in 165.6014ms
+2026-06-23 15:52:22.647 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.649 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.654 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.655 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.659 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.ShiftDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.660 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.662 +05:30 [INF] HTTP GET /api/employees responded 200 in 236.5897 ms
+2026-06-23 15:52:22.664 +05:30 [INF] HTTP GET /api/holidays responded 200 in 235.2502 ms
+2026-06-23 15:52:22.666 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.667 +05:30 [INF] Route matched with {action = "GetAll", controller = "Employees"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Int32, Int32, System.String, System.String, System.String, System.String) on controller WorkKeeper.Api.Controllers.EmployeesController (WorkKeeper.Api).
+2026-06-23 15:52:22.670 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api) in 33.0121ms
+2026-06-23 15:52:22.671 +05:30 [INF] HTTP GET /api/leave/requests responded 200 in 208.6814 ms
+2026-06-23 15:52:22.674 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 200 null application/json; charset=utf-8 268.9907ms
+2026-06-23 15:52:22.678 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - 200 null application/json; charset=utf-8 268.5713ms
+2026-06-23 15:52:22.679 +05:30 [INF] Route matched with {action = "GetAll", controller = "Holidays"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Nullable`1[System.Int32], System.String) on controller WorkKeeper.Api.Controllers.HolidaysController (WorkKeeper.Api).
+2026-06-23 15:52:22.684 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.ShiftsController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.687 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 200 null application/json; charset=utf-8 238.968ms
+2026-06-23 15:52:22.693 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience
+FROM employees AS e
+LEFT JOIN shifts AS s ON e.shift_id = s.id
+LEFT JOIN employees AS e0 ON e.reporting_manager_id = e0.id
+2026-06-23 15:52:22.693 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.703 +05:30 [INF] HTTP GET /api/shifts responded 200 in 92.6306 ms
+2026-06-23 15:52:22.711 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@__year_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT h.id, h.created_at, h.date, h.name, h.type, h.updated_at, h0.id, h0.group_name, h0.holiday_id, h1.id, h1.holiday_id, h1.office
+FROM holidays AS h
+LEFT JOIN holiday_applicable_groups AS h0 ON h.id = h0.holiday_id
+LEFT JOIN holiday_applicable_offices AS h1 ON h.id = h1.holiday_id
+WHERE date_part('year', h.date)::int = @__year_0
+ORDER BY h.date, h.id, h0.id
+2026-06-23 15:52:22.716 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.718 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.UserDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.720 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/shifts - 200 null application/json; charset=utf-8 114.5676ms
+2026-06-23 15:52:22.727 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkKeeper.Core.Interfaces.Services.HolidayDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.728 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.730 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api) in 48.1519ms
+2026-06-23 15:52:22.736 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.738 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api) in 36.5635ms
+2026-06-23 15:52:22.739 +05:30 [INF] Route matched with {action = "GetRequests", controller = "Leave"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRequests(System.Nullable`1[System.Guid], System.String, System.String, System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], Int32, Int32) on controller WorkKeeper.Api.Controllers.LeaveController (WorkKeeper.Api).
+2026-06-23 15:52:22.742 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.746 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.750 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.HolidaysController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.755 +05:30 [INF] HTTP GET /api/employees responded 200 in 112.3427 ms
+2026-06-23 15:52:22.758 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.759 +05:30 [INF] HTTP GET /api/holidays responded 200 in 105.4460 ms
+2026-06-23 15:52:22.763 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 200 null application/json; charset=utf-8 125.7792ms
+2026-06-23 15:52:22.764 +05:30 [INF] Route matched with {action = "GetAll", controller = "Employees"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Int32, Int32, System.String, System.String, System.String, System.String) on controller WorkKeeper.Api.Controllers.EmployeesController (WorkKeeper.Api).
+2026-06-23 15:52:22.767 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/holidays?year=2026 - 200 null application/json; charset=utf-8 125.4335ms
+2026-06-23 15:52:22.776 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__userId_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT l.id, l.approved_at, l.approved_by_id, l.comments, l.created_at, l.days, l.employee_id, l.end_date, l.reason, l.rejection_reason, l.start_date, l.status, l.type, l.updated_at, l.withdrawal_reason, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience, l0.id, l0.copied_to_name, l0.leave_request_id
+FROM leave_requests AS l
+INNER JOIN employees AS e ON l.employee_id = e.id
+LEFT JOIN employees AS e0 ON l.approved_by_id = e0.id
+LEFT JOIN leave_request_copied_to AS l0 ON l.id = l0.leave_request_id
+WHERE l.employee_id = @__userId_0 OR e.reporting_manager_id = @__userId_1 OR e.line_manager_id = @__userId_1
+ORDER BY l.created_at DESC, l.id, e.id, e0.id
+2026-06-23 15:52:22.788 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience
+FROM employees AS e
+LEFT JOIN shifts AS s ON e.shift_id = s.id
+LEFT JOIN employees AS e0 ON e.reporting_manager_id = e0.id
+2026-06-23 15:52:22.791 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.LeaveRequestDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.794 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api) in 41.0195ms
+2026-06-23 15:52:22.796 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.UserDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.796 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.797 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.800 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api) in 20.7402ms
+2026-06-23 15:52:22.801 +05:30 [INF] HTTP GET /api/leave/requests responded 200 in 84.3573 ms
+2026-06-23 15:52:22.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.805 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.807 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.810 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 200 null application/json; charset=utf-8 117.4573ms
+2026-06-23 15:52:22.814 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.816 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.817 +05:30 [INF] HTTP GET /api/employees responded 200 in 71.0184 ms
+2026-06-23 15:52:22.824 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.826 +05:30 [INF] Route matched with {action = "GetRequests", controller = "Leave"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRequests(System.Nullable`1[System.Guid], System.String, System.String, System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], Int32, Int32) on controller WorkKeeper.Api.Controllers.LeaveController (WorkKeeper.Api).
+2026-06-23 15:52:22.829 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 200 null application/json; charset=utf-8 92.7514ms
+2026-06-23 15:52:22.830 +05:30 [INF] Route matched with {action = "GetAll", controller = "Employees"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Int32, Int32, System.String, System.String, System.String, System.String) on controller WorkKeeper.Api.Controllers.EmployeesController (WorkKeeper.Api).
+2026-06-23 15:52:22.845 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__userId_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT l.id, l.approved_at, l.approved_by_id, l.comments, l.created_at, l.days, l.employee_id, l.end_date, l.reason, l.rejection_reason, l.start_date, l.status, l.type, l.updated_at, l.withdrawal_reason, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience, l0.id, l0.copied_to_name, l0.leave_request_id
+FROM leave_requests AS l
+INNER JOIN employees AS e ON l.employee_id = e.id
+LEFT JOIN employees AS e0 ON l.approved_by_id = e0.id
+LEFT JOIN leave_request_copied_to AS l0 ON l.id = l0.leave_request_id
+WHERE l.employee_id = @__userId_0 OR e.reporting_manager_id = @__userId_1 OR e.line_manager_id = @__userId_1
+ORDER BY l.created_at DESC, l.id, e.id, e0.id
+2026-06-23 15:52:22.847 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, s.id, s.break_duration, s.created_at, s.end_time, s.is_overnight, s.name, s.start_time, s.time_zone, s.updated_at, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience
+FROM employees AS e
+LEFT JOIN shifts AS s ON e.shift_id = s.id
+LEFT JOIN employees AS e0 ON e.reporting_manager_id = e0.id
+2026-06-23 15:52:22.853 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.LeaveRequestDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.855 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api) in 22.4113ms
+2026-06-23 15:52:22.857 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.UserDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.857 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - null null
+2026-06-23 15:52:22.858 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.860 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api) in 19.3968ms
+2026-06-23 15:52:22.864 +05:30 [INF] CORS policy execution successful.
+2026-06-23 15:52:22.866 +05:30 [INF] HTTP GET /api/leave/requests responded 200 in 60.8457 ms
+2026-06-23 15:52:22.868 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.EmployeesController.GetAll (WorkKeeper.Api)'
+2026-06-23 15:52:22.869 +05:30 [INF] Executing endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.872 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 200 null application/json; charset=utf-8 75.3147ms
+2026-06-23 15:52:22.874 +05:30 [INF] HTTP GET /api/employees responded 200 in 59.9245 ms
+2026-06-23 15:52:22.876 +05:30 [INF] Route matched with {action = "GetRequests", controller = "Leave"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRequests(System.Nullable`1[System.Guid], System.String, System.String, System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], Int32, Int32) on controller WorkKeeper.Api.Controllers.LeaveController (WorkKeeper.Api).
+2026-06-23 15:52:22.884 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/employees?page=1&pageSize=500 - 200 null application/json; charset=utf-8 82.4337ms
+2026-06-23 15:52:22.896 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Guid), @__userId_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT l.id, l.approved_at, l.approved_by_id, l.comments, l.created_at, l.days, l.employee_id, l.end_date, l.reason, l.rejection_reason, l.start_date, l.status, l.type, l.updated_at, l.withdrawal_reason, e.id, e.address, e.alternate_phone, e.avatar_url, e.contract_type, e.created_at, e.date_of_birth, e.department, e.designation, e.email, e.employee_id, e.group_name, e.is_trainee, e.join_date, e.line_manager_id, e.name, e.office, e.organization_experience, e.password_hash, e.personal_email, e.phone, e.probation_end_date, e.profile_completed_at, e.profile_completion_status, e.reporting_manager_id, e.role, e.shift_id, e.status, e.team, e.time_zone, e.total_experience, e.updated_at, e.years_of_experience, e0.id, e0.address, e0.alternate_phone, e0.avatar_url, e0.contract_type, e0.created_at, e0.date_of_birth, e0.department, e0.designation, e0.email, e0.employee_id, e0.group_name, e0.is_trainee, e0.join_date, e0.line_manager_id, e0.name, e0.office, e0.organization_experience, e0.password_hash, e0.personal_email, e0.phone, e0.probation_end_date, e0.profile_completed_at, e0.profile_completion_status, e0.reporting_manager_id, e0.role, e0.shift_id, e0.status, e0.team, e0.time_zone, e0.total_experience, e0.updated_at, e0.years_of_experience, l0.id, l0.copied_to_name, l0.leave_request_id
+FROM leave_requests AS l
+INNER JOIN employees AS e ON l.employee_id = e.id
+LEFT JOIN employees AS e0 ON l.approved_by_id = e0.id
+LEFT JOIN leave_request_copied_to AS l0 ON l.id = l0.leave_request_id
+WHERE l.employee_id = @__userId_0 OR e.reporting_manager_id = @__userId_1 OR e.line_manager_id = @__userId_1
+ORDER BY l.created_at DESC, l.id, e.id, e0.id
+2026-06-23 15:52:22.903 +05:30 [INF] Executing OkObjectResult, writing value of type 'WorkKeeper.Core.Interfaces.Services.PagedResult`1[[WorkKeeper.Core.Interfaces.Services.LeaveRequestDto, WorkKeeper.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-23 15:52:22.905 +05:30 [INF] Executed action WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api) in 18.0321ms
+2026-06-23 15:52:22.907 +05:30 [INF] Executed endpoint 'WorkKeeper.Api.Controllers.LeaveController.GetRequests (WorkKeeper.Api)'
+2026-06-23 15:52:22.909 +05:30 [INF] HTTP GET /api/leave/requests responded 200 in 44.9379 ms
+2026-06-23 15:52:22.912 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/leave/requests?page=1&pageSize=500 - 200 null application/json; charset=utf-8 54.856ms

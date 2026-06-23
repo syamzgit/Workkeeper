@@ -1,0 +1,39 @@
+{
+  "id": "EMP001",
+  "personalInfo": {
+    "fullName": "Amit Shah",
+    "email": "amit.shah@example.com",
+    "phone": "+91 9876500001",
+    "alternatePhone": "",
+    "personalEmail": "",
+    "dateOfBirth": "",
+    "address": ""
+  },
+  "professional": {
+    "employeeId": "EMP001",
+    "designation": "Engineering Manager",
+    "department": "Engineering / Development",
+    "group": "Tech",
+    "office": "Ahmedabad",
+    "team": "Backend",
+    "reportingManager": "",
+    "lineManager": "",
+    "joinDate": "2017-03-01",
+    "status": "permanent",
+    "probationEndDate": "",
+    "shiftId": "general",
+    "timeZone": "IST",
+    "totalExperience": 12,
+    "organizationExperience": 9
+  },
+  "education": [],
+  "skills": [],
+  "documents": [],
+  "appraisal": [],
+  "exitProcess": {
+    "noticeGivenDate": "",
+    "lastWorkingDay": "",
+    "reason": "",
+    "clearanceStatus": "pending"
+  }
+}

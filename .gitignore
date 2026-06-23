@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+.dotnet/
+.templateengine/
+
+backend/**/*.binlog
+backend/**/*.log
+backend/**/bin/
+backend/**/obj/
